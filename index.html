@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-Do List — Four Panels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>To-do List <span class="check">✅</span></h1>
+  </header>
+
+  <main class="grid">
+    <!-- Card Template: copy for each section and change data-section -->
+    <section class="card coral" data-section="assignments">
+      <div class="card-header">
+        <div class="card-title">🏳️ Assignments</div>
+      </div>
+      <div class="card-body">
+        <h3>Scholarly Pursuits:</h3>
+
+        <form class="add-form" data-form="assignments">
+          <input type="text" placeholder="Add new task..." name="task" required />
+          <select name="priority" title="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul class="task-list" data-list="assignments"></ul>
+      </div>
+      <div class="card-footer"> <!-- small footer icons if needed --> </div>
+    </section>
+
+    <section class="card purple" data-section="study">
+      <div class="card-header">
+        <div class="card-title">🌟 Study Schedule</div>
+      </div>
+      <div class="card-body">
+        <h3>Strategic Learning:</h3>
+        <form class="add-form" data-form="study">
+          <input type="text" placeholder="Add new task..." name="task" required />
+          <select name="priority" title="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul class="task-list" data-list="study"></ul>
+      </div>
+    </section>
+
+    <section class="card mint" data-section="personal">
+      <div class="card-header">
+        <div class="card-title">⏱️ Personal Goals</div>
+      </div>
+      <div class="card-body">
+        <h3>Balancing Act:</h3>
+        <form class="add-form" data-form="personal">
+          <input type="text" placeholder="Add new task..." name="task" required />
+          <select name="priority" title="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul class="task-list" data-list="personal"></ul>
+      </div>
+    </section>
+
+    <section class="card blue" data-section="fun">
+      <div class="card-header">
+        <div class="card-title">🎧 Entertainment Program</div>
+      </div>
+      <div class="card-body">
+        <h3>Just Relax!!!</h3>
+        <form class="add-form" data-form="fun">
+          <input type="text" placeholder="Add new task..." name="task" required />
+          <select name="priority" title="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul class="task-list" data-list="fun"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Built with ❤️ — Paste these three files into a folder and open index.html</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
